@@ -1,13 +1,8 @@
 ﻿{
-    "packVersion":  "1.0.1",
+    "packVersion":  "1.0.2",
     "minecraftVersion":  "1.21.1",
     "neoforgeVersion":  "",
     "mods":  [
-                 {
-                     "fileName":  "[1.21.1] SecurityCraft v1.10.2.1.jar",
-                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
-                     "sha256":  null
-                 },
                  {
                      "fileName":  "croptopia-neoforge-1.21.1-4.2.4.jar",
                      "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/croptopia-neoforge-1.21.1-4.2.4.jar",
@@ -42,11 +37,6 @@
                      "fileName":  "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
                      "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
                      "sha256":  "953A7840261EB79959769A97CAA60CBA2EE141700A4CBE208825268327136BDF"
-                 },
-                 {
-                     "fileName":  "spudaciousshops-1.9.10.jar",
-                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/spudaciousshops-1.9.10.jar",
-                     "sha256":  "5C0F74A5DB2FCE03945362A185ACFA940D3B58C786F0FD8D365666488AD317E6"
                  }
              ]
 }
