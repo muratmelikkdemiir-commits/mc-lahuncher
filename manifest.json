@@ -1,8 +1,52 @@
 ﻿{
-    "packVersion":  "1.0.0",
+    "packVersion":  "1.0.1",
     "minecraftVersion":  "1.21.1",
     "neoforgeVersion":  "",
     "mods":  [
-
+                 {
+                     "fileName":  "[1.21.1] SecurityCraft v1.10.2.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
+                     "sha256":  null
+                 },
+                 {
+                     "fileName":  "croptopia-neoforge-1.21.1-4.2.4.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/croptopia-neoforge-1.21.1-4.2.4.jar",
+                     "sha256":  "6BBCA7DA92548A727ABD29BC04FBD659DFF87718AE24A1558D8AE83F654C6574"
+                 },
+                 {
+                     "fileName":  "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+                     "sha256":  "875647CA276C2CFC9418EE2D62398C61380EAC8D79AB0E555AEFA09AC3B07D18"
+                 },
+                 {
+                     "fileName":  "farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
+                     "sha256":  "900A765DC6E92EA5987B7589325C2A9241D1A5F1C8DA92A4E585BC2920C5F959"
+                 },
+                 {
+                     "fileName":  "FarmersDelight-1.21.1-1.3.4.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/FarmersDelight-1.21.1-1.3.4.jar",
+                     "sha256":  "139AD7696462C89C03EEA463F805ABFFA552526C5DADAADAE221DD9624CB197C"
+                 },
+                 {
+                     "fileName":  "framework-neoforge-1.21.1-0.13.11.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/framework-neoforge-1.21.1-0.13.11.jar",
+                     "sha256":  "429EA90A162D7C25C1463EE60979E4D7B1DDB525D9384A3A2A2F45D70BDA03F5"
+                 },
+                 {
+                     "fileName":  "marbledsfirstaid-1.21.1neo-1.3.0.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/marbledsfirstaid-1.21.1neo-1.3.0.0.jar",
+                     "sha256":  "228D533CA72C30CC4A12A899BE338B0E8B286767CF8EBCBBE94EAE6CF634FA16"
+                 },
+                 {
+                     "fileName":  "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+                     "sha256":  "953A7840261EB79959769A97CAA60CBA2EE141700A4CBE208825268327136BDF"
+                 },
+                 {
+                     "fileName":  "spudaciousshops-1.9.10.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/spudaciousshops-1.9.10.jar",
+                     "sha256":  "5C0F74A5DB2FCE03945362A185ACFA940D3B58C786F0FD8D365666488AD317E6"
+                 }
              ]
 }
