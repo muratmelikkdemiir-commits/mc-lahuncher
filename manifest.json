@@ -1,12 +1,147 @@
 ﻿{
-    "packVersion":  "1.0.2",
+    "packVersion":  "2.0",
     "minecraftVersion":  "1.21.1",
     "neoforgeVersion":  "",
     "mods":  [
                  {
+                     "fileName":  "[1.21.1] SecurityCraft v1.10.2.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar",
+                     "sha256":  null
+                 },
+                 {
+                     "fileName":  "AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar",
+                     "sha256":  "504673115B745C38D4B89322509D7056617ED25E1B63118D482D1798627BC95B"
+                 },
+                 {
+                     "fileName":  "appleskin-neoforge-mc1.21-3.0.9.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+                     "sha256":  "38B48DD6231341C9F964CE6E42C57EC866C6CC8F72BEC938390A59BAFB3922DF"
+                 },
+                 {
+                     "fileName":  "architectury-13.0.12-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/architectury-13.0.12-neoforge.jar",
+                     "sha256":  "AA558D884C9D35399BF5471E042D6BE30C32E4A1CF0A5D06A4480AD49DBA3AC0"
+                 },
+                 {
+                     "fileName":  "automobility_fix-1.0.1+1.21.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/automobility_fix-1.0.1%2B1.21.1-neoforge.jar",
+                     "sha256":  "DCDDF1250FB71E81011B24C9B4D0154BF7EB056847670E5ADF3A50CB7A84E3BF"
+                 },
+                 {
+                     "fileName":  "Automobility-UNOFFICIAL-NeoForge-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Automobility-UNOFFICIAL-NeoForge-1.21.1.jar",
+                     "sha256":  "EB77A92F5399EBCE3CA612A068106F9855C8B6961812CFFB156F76B733A9BB3A"
+                 },
+                 {
+                     "fileName":  "balm-neoforge-1.21.1-21.0.68.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/balm-neoforge-1.21.1-21.0.68.jar",
+                     "sha256":  "41AEC12FADABBDE86C6CAD44B69996D6B23E1B8AC3A64AE64E4AFFEAC82F18C5"
+                 },
+                 {
+                     "fileName":  "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+                     "sha256":  "99E4EDEACFD7C9B0992144988DF4F190DCB7955A7CC1E7323715505B3579BC9B"
+                 },
+                 {
+                     "fileName":  "blocktop-games-2.0.1+1.21.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/blocktop-games-2.0.1%2B1.21.1-neoforge.jar",
+                     "sha256":  "520D383281A03A53533F4B1C03034DE46BD78327D6A366F5657F0ECBD24E4252"
+                 },
+                 {
+                     "fileName":  "bodyworks-1.1.2.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/bodyworks-1.1.2.jar",
+                     "sha256":  "5098F3C8F93FB65975A736437A4C5BC48A977CFC1A2DBEDFD4E099AA0C422E00"
+                 },
+                 {
+                     "fileName":  "bookshelf-neoforge-1.21.1-21.1.81.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+                     "sha256":  "19E88D40DA2B6A114C2B808F7FB469D96E66A5379DF0A8A43FCB7834498B3E76"
+                 },
+                 {
+                     "fileName":  "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+                     "sha256":  "A04533B015E8E4D411D571C081C3FF7B28FB42AB6DEA0046A3CDE3E54166BEFD"
+                 },
+                 {
+                     "fileName":  "chefsdelight-1.0.6.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/chefsdelight-1.0.6.jar",
+                     "sha256":  "E89CCAE883669019178C4C157489DFF68382E6F9001B8067F1CEE06B5B8B4BA2"
+                 },
+                 {
+                     "fileName":  "chefworkbench-1.21.1-neoforge-1.1.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/chefworkbench-1.21.1-neoforge-1.1.0.jar",
+                     "sha256":  "72E460AC197F59B9AA55068B72E3905E86DCDE5B07A52967578AEBF60CC65051"
+                 },
+                 {
+                     "fileName":  "cloth-config-15.0.166-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/cloth-config-15.0.166-neoforge.jar",
+                     "sha256":  "A9E5A11956B9E1600A7A11565987E2903CF20EF1208554C2DAF8E6BBA73C130F"
+                 },
+                 {
+                     "fileName":  "comforts-neoforge-9.0.5+1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/comforts-neoforge-9.0.5%2B1.21.1.jar",
+                     "sha256":  "6B0FD35A1349107E08A45539ADBDE9683BB203FEBC43A3305F6FC4AC73E59615"
+                 },
+                 {
+                     "fileName":  "Controlling-neoforge-1.21.1-19.0.7.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+                     "sha256":  "369BBADD4B389884DCBE84F3D9FB0133167AF9BC9B37D6912F44D35C9BB62AEF"
+                 },
+                 {
+                     "fileName":  "corpse-neoforge-1.21.1-1.1.22.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/corpse-neoforge-1.21.1-1.1.22.jar",
+                     "sha256":  "3733D86452B9AC572E924C2946E15E6B7052CC8FC990911F1C79B36AC3651B9F"
+                 },
+                 {
+                     "fileName":  "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+                     "sha256":  "680848C9288935D4458524B98BFF0114DD46827E0938734DCB64190BB1B204CF"
+                 },
+                 {
                      "fileName":  "croptopia-neoforge-1.21.1-4.2.4.jar",
                      "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/croptopia-neoforge-1.21.1-4.2.4.jar",
                      "sha256":  "6BBCA7DA92548A727ABD29BC04FBD659DFF87718AE24A1558D8AE83F654C6574"
+                 },
+                 {
+                     "fileName":  "Cuffed-1.21.1-1.1.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Cuffed-1.21.1-1.1.1-neoforge.jar",
+                     "sha256":  "88013C418C0AAC2491B3835CB21872FD84A08ADC598B12BF4631B8F154680479"
+                 },
+                 {
+                     "fileName":  "DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
+                     "sha256":  "361D1025A8A81F8E77D21DA5332BD8390C80C316BAE256F8513DE97C9F6C9970"
+                 },
+                 {
+                     "fileName":  "DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar",
+                     "sha256":  "2C36DD055872AA7643F2A4CC787C998DCDDF62910D17C4A166D250F6D55E6CBE"
+                 },
+                 {
+                     "fileName":  "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+                     "sha256":  "78CB67C9FAEFF5D1CB4DA48D41E48ECC47BADDAAEC0F792E6EDC8207AEE0AB8E"
+                 },
+                 {
+                     "fileName":  "EnhancedVisuals_NEOFORGE_v1.8.36_mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/EnhancedVisuals_NEOFORGE_v1.8.36_mc1.21.1.jar",
+                     "sha256":  "000623DC322C23139C89FF52730CF7901924B755C8E706C8BC5732925CEC53D8"
+                 },
+                 {
+                     "fileName":  "entity_model_features-3.3.17-1.21-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/entity_model_features-3.3.17-1.21-neoforge.jar",
+                     "sha256":  "98575172D7344B88F7937E9FE7B7AB7E3D407AF60B5A5E48B7C60EF0836F2F9A"
+                 },
+                 {
+                     "fileName":  "entity_texture_features-7.2.11-1.21-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/entity_texture_features-7.2.11-1.21-neoforge.jar",
+                     "sha256":  "3FD1006BE1B25F2D604F2BC4FBA8DEFB3DFA2F40944503BE719CD024D8D00553"
+                 },
+                 {
+                     "fileName":  "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                     "sha256":  "A56939AC00F863E561C6E366561CCAB75C30456EC35D15ECF754E5A6FA9571C4"
                  },
                  {
                      "fileName":  "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
@@ -24,9 +159,139 @@
                      "sha256":  "139AD7696462C89C03EEA463F805ABFFA552526C5DADAADAE221DD9624CB197C"
                  },
                  {
+                     "fileName":  "FazRoleplayClothes-Neo1.21.1-1.6.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/FazRoleplayClothes-Neo1.21.1-1.6.1.jar",
+                     "sha256":  "61A20671EB8A5FAADDC96670A5EC27555FE474B17A427895D0B459FCEC6B1290"
+                 },
+                 {
+                     "fileName":  "ferritecore-7.0.3-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/ferritecore-7.0.3-neoforge.jar",
+                     "sha256":  "D87EA28262715EBFF45B8A82D493E6B468E7A4521BC021DF5D88302196D030A8"
+                 },
+                 {
+                     "fileName":  "ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+                     "sha256":  "1FFFE12E3E8343EF52D306EE29F7D6F6724D47A185A375C4A3C75AAB3894C68D"
+                 },
+                 {
                      "fileName":  "framework-neoforge-1.21.1-0.13.11.jar",
                      "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/framework-neoforge-1.21.1-0.13.11.jar",
                      "sha256":  "429EA90A162D7C25C1463EE60979E4D7B1DDB525D9384A3A2A2F45D70BDA03F5"
+                 },
+                 {
+                     "fileName":  "ftb-library-neoforge-2101.1.41.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/ftb-library-neoforge-2101.1.41.jar",
+                     "sha256":  "C77728D73D363F50736C0E1EF071FD32F9743883E9352684737F352FCC042A7A"
+                 },
+                 {
+                     "fileName":  "functionalstorage-1.21.1-1.5.8.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/functionalstorage-1.21.1-1.5.8.jar",
+                     "sha256":  "E3E7368C28A24E7DE5B877988AA92CC94CA7417C8F60B7D28E7F584A94A51147"
+                 },
+                 {
+                     "fileName":  "geckolib-neoforge-1.21.1-4.9.6.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+                     "sha256":  "F1D8BB6BEB736D566E1EF5F9CF53FFE32D820668C79CA4599C856C61F4AED9EE"
+                 },
+                 {
+                     "fileName":  "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                     "sha256":  "D9EA421E7449A35CF3ADC41C9F740156342B7B17A08B1BE843660608AF7B60F9"
+                 },
+                 {
+                     "fileName":  "glowingtrims-0.1.0-neoforge-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/glowingtrims-0.1.0-neoforge-1.21.1.jar",
+                     "sha256":  "F47BA256F2D278CEE132CAF11DC96257D2F4B5142D69849CAF56C4C08686042F"
+                 },
+                 {
+                     "fileName":  "handcrafted-neoforge-1.21.1-4.0.3.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+                     "sha256":  "6F2A776FB28ED07D370899814E5E711FBEEBE31396097D78A3B550439B364948"
+                 },
+                 {
+                     "fileName":  "handyphone-1.8.1-neoforge-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/handyphone-1.8.1-neoforge-1.21.1.jar",
+                     "sha256":  "9EA004491C3B0761C29446822AA076894A067D1960EC86A3344255AEB5879D20"
+                 },
+                 {
+                     "fileName":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+                     "sha256":  "7D7B1D7B9F71D5303E42B2FA45F222A5AB06E0EF5982ABB6DA5DD9CC449B3702"
+                 },
+                 {
+                     "fileName":  "InvMove-0.9.3+1.21.1-NeoForge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/InvMove-0.9.3%2B1.21.1-NeoForge.jar",
+                     "sha256":  "E84329E06D40346A88B3EDA5985500DED34EFAD2AD30C43F1DD3A486EFF58D1B"
+                 },
+                 {
+                     "fileName":  "inventoryessentials-neoforge-1.21.1-21.1.20.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/inventoryessentials-neoforge-1.21.1-21.1.20.jar",
+                     "sha256":  "B945B5594A885B15B4B966B1AA6CBE1D392ABA9B154A95A43E5731F9F6E01646"
+                 },
+                 {
+                     "fileName":  "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+                     "sha256":  "60D5F8BF52F25E9986440F4A4270A6BD986D9CFF994510E1108AC1547063B314"
+                 },
+                 {
+                     "fileName":  "ironchest-1.21-neoforge-16.0.7.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/ironchest-1.21-neoforge-16.0.7.jar",
+                     "sha256":  "DAE66A38A33C2ADAC6CA0B7A4FBF4B365BA37A6A1F7A10961028617965C1FCAF"
+                 },
+                 {
+                     "fileName":  "ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+                     "sha256":  "97C0D7C323FDA4AA852FDCE69BF1250A40323BB9D34EF6C87790E07334D1C2DE"
+                 },
+                 {
+                     "fileName":  "Jade-1.21.1-NeoForge-15.10.6.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+                     "sha256":  "276F1F65A20D04F536989C4F311949D770B52C440C23C2B904A08860F3C93810"
+                 },
+                 {
+                     "fileName":  "januszowoubrania-1.1.1-neoforge-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/januszowoubrania-1.1.1-neoforge-1.21.1.jar",
+                     "sha256":  "BB426C58C17F995DAC28AD2EA3D533DD7C974854F5AAF9B87A5B51EBF9330757"
+                 },
+                 {
+                     "fileName":  "jei-1.21.1-neoforge-19.76.1.484.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+                     "sha256":  "792672A26E6F301916D2E234CA90311A3D9BC4CA2681FB2E4B967B07A97F0554"
+                 },
+                 {
+                     "fileName":  "konkrete_neoforge_1.9.9_MC_1.21.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+                     "sha256":  "791C5538751DD3015EF3A2CE92D98719E1A28A48EBBD817B78506771256654CD"
+                 },
+                 {
+                     "fileName":  "kotlinforforge-5.13.0-all.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/kotlinforforge-5.13.0-all.jar",
+                     "sha256":  "1AA52C3E992D8EE4D1B9E9BDB0C62BF7AD03845195136D63F312ADE6F30809DE"
+                 },
+                 {
+                     "fileName":  "lambdynamiclights-4.8.12-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/lambdynamiclights-4.8.12-1.21.1.jar",
+                     "sha256":  "2F772B6BE0EFBD7894FB5414A285261C7AF301DF6EA94596720053EF4722C7BF"
+                 },
+                 {
+                     "fileName":  "lexiconfig-neoforge-1.4.22-novel.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/lexiconfig-neoforge-1.4.22-novel.jar",
+                     "sha256":  "DDD7FAF4CF9DE2CFF58AFA5D80762D7DB7FBC93951518E4CD714074620B8F54F"
+                 },
+                 {
+                     "fileName":  "lithium-neoforge-0.15.4+mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+                     "sha256":  "488F33216030C1CB0BAA33E59DE3D657D08D5795A6C2080C8C8BBBC133FC8757"
+                 },
+                 {
+                     "fileName":  "lockylocks-1.0.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/lockylocks-1.0.0.jar",
+                     "sha256":  "68A12C4A8AD265FFA7B188E04EBB3FF7B5FAEC8C90E38EE282F9D77632C6A510"
+                 },
+                 {
+                     "fileName":  "malisisdoorsreborn-neoforge-1.21.1-1.0.20.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/malisisdoorsreborn-neoforge-1.21.1-1.0.20.jar",
+                     "sha256":  "EE3D543C2599366A4278EC6B6B583CB1A96592D028A9E943C627A196B0C086F4"
                  },
                  {
                      "fileName":  "marbledsfirstaid-1.21.1neo-1.3.0.0.jar",
@@ -34,9 +299,249 @@
                      "sha256":  "228D533CA72C30CC4A12A899BE338B0E8B286767CF8EBCBBE94EAE6CF634FA16"
                  },
                  {
+                     "fileName":  "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+                     "sha256":  "87261E309F5E10C9910169D5ACBBA613CAB3A2D2270698B0BD47E657A45B0518"
+                 },
+                 {
+                     "fileName":  "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+                     "sha256":  "B27CD68A7673874B0F6D765BDEF2A022666CC07CA0E5057209A16D1A535DA9E4"
+                 },
+                 {
+                     "fileName":  "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+                     "sha256":  "E4B0E5A5B67DECC2285E71F017FB4F60284796FA0838DE3EDEAF6B7CB0395735"
+                 },
+                 {
+                     "fileName":  "mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+                     "sha256":  "F04B51518F75C8A7D5FE1BE5589DBCB8A7B0D4F67373CA903578804D971B1286"
+                 },
+                 {
+                     "fileName":  "mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+                     "sha256":  "177FE382FF22CAA14983D862EAD2717321315A5E4AFA778D245E9ACD2F61608D"
+                 },
+                 {
+                     "fileName":  "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+                     "sha256":  "8970C40EC622EDD34C9B055226B403AF08AB441C77303A6DC625AE18005F8184"
+                 },
+                 {
+                     "fileName":  "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+                     "sha256":  "25C79DEF993A24B05B0F8494EE9417717D469BC000D5ED7C219B47DCC3B3E9C8"
+                 },
+                 {
+                     "fileName":  "melody_neoforge_1.0.10_MC_1.21.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/melody_neoforge_1.0.10_MC_1.21.jar",
+                     "sha256":  "6B973A4564703C531FC0EAE09DB08B07A38091E0A743C687B8D2049457E84871"
+                 },
+                 {
+                     "fileName":  "mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
+                     "sha256":  "6B4E8B2CA151756585672CA5DABF0ECAB7DF64F09F612D469BCBD9132E6AA6EC"
+                 },
+                 {
+                     "fileName":  "mineboard-neoforge-1.21.1-0.1.0-beta.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mineboard-neoforge-1.21.1-0.1.0-beta.1.jar",
+                     "sha256":  "7EB8C23205A6EDF9EA144C102C0E7F7F4D8415A4A1844044DE03E57DCF1E0651"
+                 },
+                 {
+                     "fileName":  "minevegas-casino-neoforge-1.21.1-1.1.5.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/minevegas-casino-neoforge-1.21.1-1.1.5.jar",
+                     "sha256":  "FD988091D6BCAE4378E88C0CDE8776CD8DB767C6BD494F91BC669B3343687BEE"
+                 },
+                 {
+                     "fileName":  "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/modernfix-neoforge-5.28.0-mc1.21.1.jar",
+                     "sha256":  "A2A6C96A5B56A1AB329A6DAB1B1AE84EB73942DF394201BB53F3904B061D153A"
+                 },
+                 {
+                     "fileName":  "moonlight-1.21.1-3.9.6-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/moonlight-1.21.1-3.9.6-neoforge.jar",
+                     "sha256":  "3CB653F1FF215AB01BAEDD55CF372C42B5B56A8118EA1D1C7B0D3D0EBB0E3683"
+                 },
+                 {
+                     "fileName":  "mru-1.0.41+1.21.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/mru-1.0.41%2B1.21.1-neoforge.jar",
+                     "sha256":  "245EBEC0B410FB1A7456BB0CD970EA015FB7C243A0F45A4D79D655DC01BB6D89"
+                 },
+                 {
+                     "fileName":  "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                     "sha256":  "6FC7541451BB539D89ECCC0CC33422182AB7955863AF743230744293BE73B738"
+                 },
+                 {
+                     "fileName":  "pick-your-bed-1.21.1-1.3.11-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/pick-your-bed-1.21.1-1.3.11-neoforge.jar",
+                     "sha256":  "03376E48E016EC8D98D26F04013A744C2F57A1D76A7D55EA5EFE46A232038B56"
+                 },
+                 {
+                     "fileName":  "Placebo-1.21.1-9.9.4.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Placebo-1.21.1-9.9.4.jar",
+                     "sha256":  "D8952C019D6E54BEFE37155BC9876985EC57BF73DD33872115C7A65AC6BCEBA0"
+                 },
+                 {
+                     "fileName":  "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+                     "sha256":  "1699B7E1767B6B41A1E7A40241C67DE0D82432D3052A70E8D8F3EE3D3F9568FA"
+                 },
+                 {
+                     "fileName":  "policehat-neoforge-1.21.1-1.1.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/policehat-neoforge-1.21.1-1.1.0.jar",
+                     "sha256":  "02010ECF0C0A3690B2751386BEB4755BA0B6D7C23E28436916ADB91D57122E7F"
+                 },
+                 {
+                     "fileName":  "polymorph-neoforge-1.1.0+1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/polymorph-neoforge-1.1.0%2B1.21.1.jar",
+                     "sha256":  "BEC8118978ADEB052DE9C4EAF9A595830621D82515A764F32F9C8A4DD52AB94B"
+                 },
+                 {
+                     "fileName":  "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+                     "sha256":  "DED9EA8677F407CBF280B0EE33866AE70859A7C476EF0F60FD35A9BE2EE9B91A"
+                 },
+                 {
+                     "fileName":  "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+                     "sha256":  "CB02DE7E1D4A133746EC7B43A64EDDC2CB621122CDC49E134A15272F456C31F2"
+                 },
+                 {
                      "fileName":  "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
                      "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
                      "sha256":  "953A7840261EB79959769A97CAA60CBA2EE141700A4CBE208825268327136BDF"
+                 },
+                 {
+                     "fileName":  "reskillable-4.1.8-1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/reskillable-4.1.8-1.21.1.jar",
+                     "sha256":  "5FEA50627FE26A02CC3AB521EC4D53E0E9A9DEB5511AD093B854DC71A225F9A3"
+                 },
+                 {
+                     "fileName":  "resourcefullib-neoforge-1.21-3.0.12.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+                     "sha256":  "5E36F2C69DE008DC5795F730C84AB767688F15C810944B585485349A0C911261"
+                 },
+                 {
+                     "fileName":  "Searchables-neoforge-1.21.1-1.0.2.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+                     "sha256":  "CA193F0C69033D8F709F9E073A7C1EF4EA46714E5C2F94EB23ACE12781C6AA68"
+                 },
+                 {
+                     "fileName":  "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+                     "sha256":  "86D89FCE593F868CB6B542943C0F82850CA56970FE0327E401966D8D0420861D"
+                 },
+                 {
+                     "fileName":  "signpost-neoforge-1.21.1-2.04.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/signpost-neoforge-1.21.1-2.04.1.jar",
+                     "sha256":  "306F620690B0230CB42E0D21FF016CF54ECDF5FC75D789F4DF43234E7652A01B"
+                 },
+                 {
+                     "fileName":  "simpleradio-neoforge-1.21.1-4.6.7.10.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/simpleradio-neoforge-1.21.1-4.6.7.10.jar",
+                     "sha256":  "67FF8DB0863BEC51D40E560A20506B27F8A106B4D97A66164018D24DE07A7116"
+                 },
+                 {
+                     "fileName":  "Slidingdoors 1.21.1 - v1.3 - NeoForge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/Slidingdoors%201.21.1%20-%20v1.3%20-%20NeoForge.jar",
+                     "sha256":  "EA515878D0A2BD52043DC821606229EC332D4EECA5C5C6E13A3E1A056AECDDB9"
+                 },
+                 {
+                     "fileName":  "sodium-neoforge-0.8.15-mc1.21.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/sodium-neoforge-0.8.15-mc1.21.1.jar",
+                     "sha256":  "2CB5842101F43D21EBEAA03DC0CF3CD5C88E3893306D00431F276DDFA599BB9A"
+                 },
+                 {
+                     "fileName":  "solcarrot-1.21.1-1.16.6.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/solcarrot-1.21.1-1.16.6.jar",
+                     "sha256":  "AE3E73A08C8373FBEE639B2FEAF21C2E08CAF9E4A44F8DFA610F44A5143F2FD1"
+                 },
+                 {
+                     "fileName":  "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+                     "sha256":  "B3C3E6B55B0783EB3F7ADEABDC87C44454BF86B849FB9C0E2062952702C86B14"
+                 },
+                 {
+                     "fileName":  "sounds-2.4.22+lts+1.21.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar",
+                     "sha256":  "D3BDA0A7A5B1F267747DA182E788139DA380F625EAF96A5C2A8FA5BCB8D908B7"
+                 },
+                 {
+                     "fileName":  "spark-1.10.124-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/spark-1.10.124-neoforge.jar",
+                     "sha256":  "647E8A81AFBE414DBA1DF4BA15FD06C5D32D4CB544E68828405E8E074C2E16DB"
+                 },
+                 {
+                     "fileName":  "spudaciousshops-1.9.10.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/spudaciousshops-1.9.10.jar",
+                     "sha256":  "5C0F74A5DB2FCE03945362A185ACFA940D3B58C786F0FD8D365666488AD317E6"
+                 },
+                 {
+                     "fileName":  "stackedblocks-25.02.13-1.21-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/stackedblocks-25.02.13-1.21-neoforge.jar",
+                     "sha256":  "37348A4A27AFB954087D4E1DD0F64242D19D6E3D6ABABA4B85CAAB6781FED69B"
+                 },
+                 {
+                     "fileName":  "stackedblocksfarmersdelight-25.02.13-1.21-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/stackedblocksfarmersdelight-25.02.13-1.21-neoforge.jar",
+                     "sha256":  "F60E68A8E83CD01255F1EA278B0AFADF6914920460087565B2B7A26C4D55B8EF"
+                 },
+                 {
+                     "fileName":  "studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar",
+                     "sha256":  "D9597FBE4DA62E9A0A88E7DACD951AC9BB8425806EC73D8BE64ED9F8E6057414"
+                 },
+                 {
+                     "fileName":  "tabletop_stuff-1.21.1-neoforge-0.1.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/tabletop_stuff-1.21.1-neoforge-0.1.0.jar",
+                     "sha256":  "E9742A05DC703CBBE2F724EDA9F4090224126E01000C56566E836014E2FF0136"
+                 },
+                 {
+                     "fileName":  "tarsokey-neoforge-1.21.1-1.0.7.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/tarsokey-neoforge-1.21.1-1.0.7.jar",
+                     "sha256":  "E039489F86BFD3244BC3D4D20511B1DAE62B9CF4A0480D56DA69B31C9A6FDFA6"
+                 },
+                 {
+                     "fileName":  "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                     "sha256":  "EDB34C388FE17EA88D0A7FD11174BBF8AE8F28A4C8CE886F1BF9A5CF0EBC36B8"
+                 },
+                 {
+                     "fileName":  "titanium-1.21-4.0.56.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/titanium-1.21-4.0.56.jar",
+                     "sha256":  "1484DEB188AA48CE52A321F1DBD08DB6B8AE1E604A4BC3148CDF0DB460F9BEA7"
+                 },
+                 {
+                     "fileName":  "voicechat-neoforge-1.21.1-2.6.22.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+                     "sha256":  "63116A4D21BD57221482D971DD85822F7C723C210B60411670CDB0AA26873CAC"
+                 },
+                 {
+                     "fileName":  "voice-physics-forge-neoforge-2.13.0-mc1.16.5-26.x.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/voice-physics-forge-neoforge-2.13.0-mc1.16.5-26.x.jar",
+                     "sha256":  "B51F24C919DFF502618D4C81721065C578C32934398271FE67DF761145FC396B"
+                 },
+                 {
+                     "fileName":  "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+                     "sha256":  "D3398221B2262ABFE2D394B588122E5B3FD2E4D8C4BF66A5FD357352FCF51B2E"
+                 },
+                 {
+                     "fileName":  "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+                     "sha256":  "6A42B6F01BD96B496E5FCC07D4541BAD1A699D9EC8AD58AD40D5DCFE23A7D4C7"
+                 },
+                 {
+                     "fileName":  "xmmp-1.3.0-1.21.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/xmmp-1.3.0-1.21.1-neoforge.jar",
+                     "sha256":  "306F4DEBCF13C5392273DCF1267AAAE09442A91DB6224F36B483A55ECADF9E08"
+                 },
+                 {
+                     "fileName":  "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+                     "url":  "https://raw.githubusercontent.com/muratmelikkdemiir-commits/mc-lahuncher/main/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+                     "sha256":  "B5C30321B46CFAA521645A04AFF89D2804D8167A25BB23AD4B1AE8DA73093A2F"
                  }
              ]
 }
